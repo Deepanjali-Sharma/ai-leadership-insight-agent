@@ -1,0 +1,15 @@
+langchain
+langchain-core
+
+langchain-community
+langchain-groq
+transformers
+
+python-dotenv
+pypdf
+tiktoken
+
+sentence-transformers
+faiss-cpu
+
+youtube-transcript-api
