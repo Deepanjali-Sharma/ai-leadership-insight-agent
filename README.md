@@ -11,7 +11,7 @@ This project is a Retrieval-Augmented Generation (RAG) system that analyzes comp
 - Groq LLM for answer generation
 
 # Setup
-git clone <your-repo-link>
+git clone https://github.com/Deepanjali-Sharma/ai-leadership-insight-agent
 cd ai-leadership-insight-agent
 pip install -r requirements.txt
 
